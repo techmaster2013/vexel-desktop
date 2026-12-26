@@ -19,23 +19,11 @@
   "build": {
     "appId": "com.techmaster2013.vexeldesktop",
     "productName": "Vexel Desktop",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "src/**/*",
-      "package.json"
-    ],
+    "directories": { "output": "dist" },
+    "files": ["src/**/*", "assets/**/*", "package.json"],
     "asar": true,
-    "win": {
-      "target": ["nsis"]
-    },
-    "mac": {
-      "target": ["dmg"]
-    },
-    "linux": {
-      "target": ["AppImage", "deb"],
-      "category": "Game"
-    }
+    "win": { "target": ["nsis"] },
+    "mac": { "target": ["dmg"] },
+    "linux": { "target": ["AppImage", "deb"], "category": "Game" }
   }
 }
